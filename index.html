@@ -6,68 +6,139 @@
     <title>Career Week 2025 Comprehensive Plan</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
-        body { scroll-behavior: smooth; background: linear-gradient(135deg, #f7e4bc 0%, #f0c38e 100%); }
-        .accordion-button { 
-            cursor: pointer; 
-            transition: all 0.3s ease; 
-            background: linear-gradient(90deg, #f4a261 0%, #e76f51 100%);
+        body {
+            scroll-behavior: smooth;
+            background: linear-gradient(135deg, #fef3c7 0%, #fed7aa 100%);
+            font-family: 'Inter', sans-serif;
+        }
+        .accordion-button {
+            cursor: pointer;
+            transition: all 0.3s ease;
+            background: linear-gradient(90deg, #f97316 0%, #ea580c 100%);
             color: white;
             padding: 1rem;
-            font-size: 1.25rem;
+            font-size: 1.125rem;
             font-weight: 600;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-radius: 0.5rem;
         }
-        .accordion-button:hover { 
-            background: linear-gradient(90deg, #e07a5f 0%, #d64161 100%);
+        .accordion-button:hover {
+            background: linear-gradient(90deg, #ea580c 0%, #dc2626 100%);
             transform: translateY(-2px);
         }
-        .accordion-content { 
-            max-height: 0; 
-            overflow: hidden; 
-            transition: max-height 0.5s ease-in-out, padding 0.3s ease; 
-            background-color: #fff;
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s ease-in-out, padding 0.3s ease;
+            background-color: #ffffff;
             border-bottom-left-radius: 0.5rem;
             border-bottom-right-radius: 0.5rem;
             padding: 0 1rem;
         }
-        .accordion-content.open { 
-            max-height: 1200px; 
-            padding: 1rem;
+        .accordion-content.open {
+            max-height: 1000px;
+            padding: 1.5rem;
         }
-        .card { 
-            border-radius: 0.75rem; 
-            overflow: hidden; 
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
+        .card {
+            border-radius: 0.75rem;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
             transition: transform 0.3s ease, box-shadow 0.3s ease;
         }
-        .card:hover { 
-            transform: translateY(-5px); 
+        .card:hover {
+            transform: translateY(-5px);
             box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
         }
-        .nav-link { transition: color 0.3s ease; }
-        .nav-link:hover { color: #f4a261 !important; }
-        .team-list li { 
-            padding-left: 1.5rem; 
-            position: relative;
+        .nav-link {
+            transition: color 0.3s ease;
+            font-size: 1rem;
         }
-        .team-list li::before { 
-            content: "•"; 
-            color: #e76f51; 
-            position: absolute; 
-            left: 0; 
+        .nav-link:hover {
+            color: #fed7aa !important;
+        }
+        .team-list li {
+            padding-left: 1.5rem;
+            position: relative;
+            margin-bottom: 0.5rem;
+        }
+        .team-list li::before {
+            content: "•";
+            color: #ea580c;
+            position: absolute;
+            left: 0;
             font-size: 1.2rem;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 640px) {
+            .container {
+                padding-left: 1rem;
+                padding-right: 1rem;
+            }
+            h1 {
+                font-size: 2.5rem;
+            }
+            h2 {
+                font-size: 1.75rem;
+            }
+            .nav-link {
+                font-size: 0.875rem;
+            }
+            .accordion-button {
+                font-size: 1rem;
+                padding: 0.75rem;
+            }
+            .accordion-content.open {
+                padding: 1rem;
+            }
+        }
+
+        @media (min-width: 641px) and (max-width: 1024px) {
+            .container {
+                padding-left: 2rem;
+                padding-right: 2rem;
+            }
+            h1 {
+                font-size: 3.5rem;
+            }
+            h2 {
+                font-size: 2.25rem;
+            }
+        }
+
+        /* Enhanced typography and spacing */
+        h1, h2, h3 {
+            font-family: 'Inter', sans-serif;
+            font-weight: 800;
+        }
+        p, li {
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+        .section-header {
+            border-bottom: 3px solid #fed7aa;
+            padding-bottom: 0.75rem;
+            margin-bottom: 1.5rem;
+        }
+        .gradient-text {
+            background: linear-gradient(90deg, #f97316, #ea580c);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
         }
     </style>
 </head>
-<body class="font-sans antialiased text-gray-800">
-    <header class="bg-gradient-to-r from-orange-700 to-orange-500 text-white py-16 shadow-lg">
-        <div class="container mx-auto px-6 text-center">
-            <h1 class="text-5xl font-extrabold mb-2">Career Week 2025 Plan</h1>
-            <p class="text-xl">ASU Career Center</p>
+<body class="font-sans antialiased text-gray-900">
+    <header class="bg-gradient-to-r from-orange-600 to-orange-400 text-white py-12 shadow-lg">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-5xl font-extrabold mb-2 gradient-text">Career Week 2025 Plan</h1>
+            <p class="text-lg md:text-xl">ASU Career Center</p>
         </div>
     </header>
 
-    <nav class="bg-orange-600 text-white py-4 sticky top-0 z-20 shadow-md">
-        <div class="container mx-auto px-6 flex justify-center space-x-8 font-semibold">
+    <nav class="bg-orange-500 text-white py-4 sticky top-0 z-20 shadow-md">
+        <div class="container mx-auto px-4 flex flex-wrap justify-center gap-4 md:gap-8 font-semibold">
             <a href="#overview" class="nav-link">Overview</a>
             <a href="#teams" class="nav-link">Teams</a>
             <a href="#timeline" class="nav-link">Timeline</a>
@@ -76,29 +147,29 @@
         </div>
     </nav>
 
-    <main class="container mx-auto px-6 py-12">
-        <section id="overview" class="mb-16">
-            <h2 class="text-4xl font-bold mb-6 text-orange-700 border-b-2 border-orange-300 pb-2">Event Overview</h2>
-            <div class="bg-white p-8 rounded-xl shadow-xl border border-orange-200">
-                <p class="text-lg mb-4">Career Week 2025 is ASU's premier event linking students and graduates with employers. Key goals: Expose to opportunities, enable networking, facilitate interviews, and position the Career Center as the employment epicenter.</p>
-                <ul class="grid grid-cols-1 md:grid-cols-2 gap-4 list-none">
-                    <li class="bg-orange-100 p-4 rounded-lg"><strong>Days 1-3:</strong> University Dorms - Booths, talks, mentorship. Target: 10,000+ attendees.</li>
-                    <li class="bg-orange-100 p-4 rounded-lg"><strong>Days 4-5:</strong> Career Center - HR interviews for qualified graduates.</li>
-                    <li class="bg-orange-100 p-4 rounded-lg"><strong>Targets:</strong> 10k registrations, 90%+ satisfaction, robust partnerships.</li>
+    <main class="container mx-auto px-4 py-8 md:py-12">
+        <section id="overview" class="mb-12 md:mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6 text-orange-600 section-header">Event Overview</h2>
+            <div class="bg-white p-6 md:p-8 rounded-xl shadow-xl border border-orange-100">
+                <p class="text-base md:text-lg mb-4">Career Week 2025 is ASU's premier event linking students and graduates with employers. Key goals: Expose to opportunities, enable networking, facilitate interviews, and position the Career Center as the employment epicenter.</p>
+                <ul class="grid grid-cols-1 sm:grid-cols-2 gap-4 list-none">
+                    <li class="bg-orange-50 p-4 rounded-lg"><strong>Days 1-3:</strong> University Dorms - Booths, talks, mentorship. Target: 10,000+ attendees.</li>
+                    <li class="bg-orange-50 p-4 rounded-lg"><strong>Days 4-5:</strong> Career Center - HR interviews for qualified graduates.</li>
+                    <li class="bg-orange-50 p-4 rounded-lg"><strong>Targets:</strong> 10k registrations, 90%+ satisfaction, robust partnerships.</li>
                 </ul>
             </div>
         </section>
 
-        <section id="teams" class="mb-16">
-            <h2 class="text-4xl font-bold mb-6 text-orange-700 border-b-2 border-orange-300 pb-2">Team Roles & Responsibilities</h2>
-            <p class="text-lg mb-6">Teams begin in Marketing/Media, then specialize. Click to expand details (Pre/During/Post + Ideas).</p>
+        <section id="teams" class="mb-12 md:mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6 text-orange-600 section-header">Team Roles & Responsibilities</h2>
+            <p class="text-base md:text-lg mb-6">Teams begin in Marketing/Media, then specialize. Click to expand details (Pre/During/Post + Ideas).</p>
             <div class="space-y-4">
                 <div class="card">
-                    <div class="accordion-button p-4 font-semibold text-lg flex justify-between items-center" onclick="toggleAccordion(this)">
+                    <div class="accordion-button" onclick="toggleAccordion(this)">
                         1. Offline Marketing Team
                         <span>▼</span>
                     </div>
-                    <div class="accordion-content px-4 ">
+                    <div class="accordion-content">
                         <ul class="team-list space-y-2 text-gray-700">
                             <li><strong>Pre:</strong> Faculty booths 20 days prior; promote benefits, aim for 10k registrations. Use pitch scripts.</li>
                             <li><strong>During:</strong> Real-time campus pulls during Days 1-3 with flyers/games.</li>
@@ -108,11 +179,11 @@
                     </div>
                 </div>
                 <div class="card">
-                    <div class="accordion-button p-4 font-semibold text-lg flex justify-between items-center" onclick="toggleAccordion(this)">
+                    <div class="accordion-button" onclick="toggleAccordion(this)">
                         2. Media Team
                         <span>▼</span>
                     </div>
-                    <div class="accordion-content px-4">
+                    <div class="accordion-content">
                         <ul class="team-list space-y-2 text-gray-700">
                             <li><strong>Pre:</strong> Capture marketing; produce Reels/TikToks, designs, paid ads.</li>
                             <li><strong>During:</strong> Live streams, daily highlights across 5 days.</li>
@@ -122,11 +193,11 @@
                     </div>
                 </div>
                 <div class="card">
-                    <div class="accordion-button p-4 font-semibold text-lg flex justify-between items-center" onclick="toggleAccordion(this)">
+                    <div class="accordion-button" onclick="toggleAccordion(this)">
                         3. Catering Team
                         <span>▼</span>
                     </div>
-                    <div class="accordion-content px-4">
+                    <div class="accordion-content">
                         <ul class="team-list space-y-2 text-gray-700">
                             <li><strong>Pre:</strong> Sponsor deals for meals/snacks.</li>
                             <li><strong>During:</strong> Distribute to teams/VIPs; timed breaks.</li>
@@ -135,11 +206,11 @@
                     </div>
                 </div>
                 <div class="card">
-                    <div class="accordion-button p-4 font-semibold text-lg flex justify-between items-center" onclick="toggleAccordion(this)">
+                    <div class="accordion-button" onclick="toggleAccordion(this)">
                         4. Registration Team
                         <span>▼</span>
                     </div>
-                    <div class="accordion-content px-4">
+                    <div class="accordion-content">
                         <ul class="team-list space-y-2 text-gray-700">
                             <li><strong>Pre:</strong> Site training, contingency plans.</li>
                             <li><strong>During:</strong> Fast check-ins, badges; interview cards on Days 4-5.</li>
@@ -148,11 +219,11 @@
                     </div>
                 </div>
                 <div class="card">
-                    <div class="accordion-button p-4 font-semibold text-lg flex justify-between items-center" onclick="toggleAccordion(this)">
+                    <div class="accordion-button" onclick="toggleAccordion(this)">
                         5. Ushers Team
                         <span>▼</span>
                     </div>
-                    <div class="accordion-content px-4">
+                    <div class="accordion-content">
                         <ul class="team-list space-y-2 text-gray-700">
                             <li><strong>Pre:</strong> Flow drills, layout mastery.</li>
                             <li><strong>During:</strong> Gate management, attendee guidance.</li>
@@ -162,11 +233,11 @@
                     </div>
                 </div>
                 <div class="card">
-                    <div class="accordion-button p-4 font-semibold text-lg flex justify-between items-center" onclick="toggleAccordion(this)">
+                    <div class="accordion-button" onclick="toggleAccordion(this)">
                         6. Employers Relations Team
                         <span>▼</span>
                     </div>
-                    <div class="accordion-content px-4">
+                    <div class="accordion-content">
                         <ul class="team-list space-y-2 text-gray-700">
                             <li><strong>Pre:</strong> Company assignments, briefings.</li>
                             <li><strong>During:</strong> VIP support, logistics.</li>
@@ -175,11 +246,11 @@
                     </div>
                 </div>
                 <div class="card">
-                    <div class="accordion-button p-4 font-semibold text-lg flex justify-between items-center" onclick="toggleAccordion(this)">
+                    <div class="accordion-button" onclick="toggleAccordion(this)">
                         7. Info Desk Team
                         <span>▼</span>
                     </div>
-                    <div class="accordion-content px-4">
+                    <div class="accordion-content">
                         <ul class="team-list space-y-2 text-gray-700">
                             <li><strong>Pre:</strong> Agenda deep-dive, overbooking strategy.</li>
                             <li><strong>During:</strong> Session bookings, promotions.</li>
@@ -189,11 +260,11 @@
                     </div>
                 </div>
                 <div class="card">
-                    <div class="accordion-button p-4 font-semibold text-lg flex justify-between items-center" onclick="toggleAccordion(this)">
+                    <div class="accordion-button" onclick="toggleAccordion(this)">
                         8. Building Team
                         <span>▼</span>
                     </div>
-                    <div class="accordion-content px-4">
+                    <div class="accordion-content">
                         <ul class="team-list space-y-2 text-gray-700">
                             <li><strong>Pre:</strong> Trainer comms, setup prep.</li>
                             <li><strong>During:</strong> Indoor coordination, order maintenance.</li>
@@ -203,11 +274,11 @@
                     </div>
                 </div>
                 <div class="card">
-                    <div class="accordion-button p-4 font-semibold text-lg flex justify-between items-center" onclick="toggleAccordion(this)">
+                    <div class="accordion-button" onclick="toggleAccordion(this)">
                         9. Feedback Team
                         <span>▼</span>
                     </div>
-                    <div class="accordion-content px-4">
+                    <div class="accordion-content">
                         <ul class="team-list space-y-2 text-gray-700">
                             <li><strong>Pre:</strong> Form/games design.</li>
                             <li><strong>During:</strong> Interactive collections at exits.</li>
@@ -218,9 +289,9 @@
             </div>
         </section>
 
-        <section id="timeline" class="mb-16">
-            <h2 class="text-4xl font-bold mb-6 text-orange-700 border-b-2 border-orange-300 pb-2">Event Timeline</h2>
-            <div class="bg-white p-8 rounded-xl shadow-xl border border-orange-200">
+        <section id="timeline" class="mb-12 md:mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6 text-orange-600 section-header">Event Timeline</h2>
+            <div class="bg-white p-6 md:p-8 rounded-xl shadow-xl border border-orange-100">
                 <ul class="space-y-4 text-gray-700">
                     <li class="flex items-center"><span class="w-2 h-2 bg-orange-500 rounded-full mr-2"></span><strong>Pre-Event (Now - Day 1):</strong> Recruitment, training, 20-day marketing surge.</li>
                     <li class="flex items-center"><span class="w-2 h-2 bg-orange-500 rounded-full mr-2"></span><strong>Days 1-3:</strong> Arrival 3hrs early; booths from 2 PM-8 PM; smooth flow to sessions/feedback.</li>
@@ -230,28 +301,28 @@
             </div>
         </section>
 
-        <section id="improvements" class="mb-16">
-            <h2 class="text-4xl font-bold mb-6 text-orange-700 border-b-2 border-orange-300 pb-2">Innovative Improvements</h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <div class="bg-orange-100 p-6 rounded-xl card"><strong>Tech Boost:</strong> Custom app for real-time updates/bookings.</div>
-                <div class="bg-orange-100 p-6 rounded-xl card"><strong>Inclusivity:</strong> Diverse sessions, accessibility features.</div>
-                <div class="bg-orange-100 p-6 rounded-xl card"><strong>Green Init:</strong> Sustainable materials, zero-waste goals.</div>
-                <div class="bg-orange-100 p-6 rounded-xl card"><strong>Tracking:</strong> Post-event job placement surveys.</div>
-                <div class="bg-orange-100 p-6 rounded-xl card"><strong>Engagement:</strong> Gamified networking zones.</div>
+        <section id="improvements" class="mb-12 md:mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6 text-orange-600 section-header">Innovative Improvements</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-orange-50 p-6 rounded-xl card"><strong>Tech Boost:</strong> Custom app for real-time updates/bookings.</div>
+                <div class="bg-orange-50 p-6 rounded-xl card"><strong>Inclusivity:</strong> Diverse sessions, accessibility features.</div>
+                <div class="bg-orange-50 p-6 rounded-xl card"><strong>Green Init:</strong> Sustainable materials, zero-waste goals.</div>
+                <div class="bg-orange-50 p-6 rounded-xl card"><strong>Tracking:</strong> Post-event job placement surveys.</div>
+                <div class="bg-orange-50 p-6 rounded-xl card"><strong>Engagement:</strong> Gamified networking zones.</div>
             </div>
-            <p class="mt-6 text-lg">Budget: Sponsor-focused, efficient scaling. Ready for presentation!</p>
+            <p class="mt-6 text-base md:text-lg">Budget: Sponsor-focused, efficient scaling. Ready for presentation!</p>
         </section>
 
-        <section id="coordination" class="mb-16">
-            <h2 class="text-4xl font-bold mb-6 text-orange-700 border-b-2 border-orange-300 pb-2">Volunteer Manager Coordination</h2>
-            <div class="bg-white p-8 rounded-xl shadow-xl border border-orange-200">
-                <p class="text-lg">Overarch all operations: Daily syncs, issue resolution, safety protocols. Ensure seamless execution and post-event success metrics.</p>
+        <section id="coordination" class="mb-12 md:mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6 text-orange-600 section-header">Volunteer Manager Coordination</h2>
+            <div class="bg-white p-6 md:p-8 rounded-xl shadow-xl border border-orange-100">
+                <p class="text-base md:text-lg">Overarch all operations: Daily syncs, issue resolution, safety protocols. Ensure seamless execution and post-event success metrics.</p>
             </div>
         </section>
     </main>
 
-    <footer class="bg-orange-700 text-white py-6">
-        <div class="container mx-auto px-6 text-center">
+    <footer class="bg-orange-600 text-white py-6">
+        <div class="container mx-auto px-4 text-center">
             <p>&copy; 2025 ASU Career Week Plan. <a style="text-decoration: underline;" href="https://saad-portfolio-eight.vercel.app/" target="_blank">Mahmoud Saad</a></p>
         </div>
     </footer>
@@ -259,8 +330,13 @@
     <script>
         function toggleAccordion(button) {
             const content = button.nextElementSibling;
-            content.classList.toggle('open');
-            button.querySelector('span').textContent = content.classList.contains('open') ? '▲' : '▼';
+            const isOpen = content.classList.contains('open');
+            document.querySelectorAll('.accordion-content').forEach(c => c.classList.remove('open'));
+            document.querySelectorAll('.accordion-button span').forEach(s => s.textContent = '▼');
+            if (!isOpen) {
+                content.classList.add('open');
+                button.querySelector('span').textContent = '▲';
+            }
         }
     </script>
 </body>
